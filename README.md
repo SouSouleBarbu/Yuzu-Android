@@ -12,7 +12,7 @@ Android décide du moment d’exécution des tâches d’arrière-plan. Après u
 
 ## Compilation
 
-Ouvrez ce dépôt à sa racine dans Android Studio, ou utilisez le wrapper Gradle avec un JDK 17 et le SDK Android 35.
+Ouvrez ce dépôt à sa racine dans Android Studio, ou utilisez le wrapper Gradle avec un JDK 17 et le SDK Android 36. Le tag `v1.0.8` correspond à la version publiée avec le SDK Android 35.
 
 ```sh
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
