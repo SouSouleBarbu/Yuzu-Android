@@ -1,0 +1,1 @@
+Shared shopping lists with offline sync for your own Yuzu server

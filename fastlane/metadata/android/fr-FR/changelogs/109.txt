@@ -1,0 +1,1 @@
+Première version GPL-3.0 préparée pour F-Droid, signée avec la clé développeur habituelle. Fiche disponible en français et en anglais.

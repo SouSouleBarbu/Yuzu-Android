@@ -1,0 +1,5 @@
+Yuzu is an Android client for shared shopping lists hosted on your own Yuzu server.
+
+Open your list once while connected. You can then edit the list offline and keep shopping when the connection drops. The app saves changes on the device and sends them in the background when a connection returns.
+
+A compatible self-hosted Yuzu server (version 1.0.6 or later with the Android sync protocol) and an HTTPS address are required. The server software is distributed separately under the MIT license with Commons Clause.

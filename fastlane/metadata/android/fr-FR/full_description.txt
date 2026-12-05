@@ -1,0 +1,5 @@
+Yuzu est un client Android pour les listes de courses partagées sur votre propre serveur Yuzu.
+
+Ouvrez une liste une première fois en ligne. Vous pouvez ensuite la modifier sans connexion. L’application enregistre vos changements sur le téléphone et les envoie en arrière-plan au retour du réseau.
+
+Un serveur Yuzu auto-hébergé compatible (version 1.0.6 ou ultérieure prenant en charge le protocole de synchronisation Android) et une adresse HTTPS sont requis. Le serveur est distribué séparément sous licence MIT avec Commons Clause.

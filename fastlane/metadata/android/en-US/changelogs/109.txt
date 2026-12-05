@@ -1,0 +1,1 @@
+First GPL-3.0 release prepared for F-Droid. Uses the existing developer signing key and includes the app listing in English and French.
