@@ -1,6 +1,6 @@
 # Composants tiers
 
-La licence MIT de ce dépôt couvre le code et les ressources propres à Yuzu Android. Les composants tiers conservent leurs licences respectives.
+Le code propre à Yuzu Android est publié sous GPL-3.0. Les composants tiers sont distribués sous leurs licences respectives.
 
 - AndroidX, dont WebKit et WorkManager, est distribué sous Apache-2.0. [Sources et licences AndroidX](https://github.com/androidx/androidx)
 - La bibliothèque standard Kotlin et Kotlin Coroutines sont distribuées sous Apache-2.0. [Kotlin](https://github.com/JetBrains/kotlin/blob/master/license/LICENSE.txt) · [Kotlin Coroutines](https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)

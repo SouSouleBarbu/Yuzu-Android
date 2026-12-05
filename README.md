@@ -1,6 +1,14 @@
 # Yuzu pour Android
 
-Yuzu Android affiche vos listes de courses depuis votre serveur Yuzu. Après une première ouverture en ligne, vous pouvez modifier vos listes hors connexion. WorkManager envoie les modifications quand le réseau revient, même lorsque l’application est en arrière-plan.
+Yuzu Android est le client mobile de [Yuzu](https://github.com/SouSouleBarbu/Yuzu), une application de listes de courses à auto-héberger. Ouvrez une liste en ligne une première fois pour pouvoir la modifier hors connexion. Quand le réseau revient, l’application envoie les modifications à votre serveur, même en arrière-plan.
+
+## Aperçu
+
+Ces captures du projet Yuzu montrent l’interface web utilisée dans le client Android.
+
+| Liste en mode clair | Liste en mode sombre | Suggestions de produits |
+| --- | --- | --- |
+| <img src="screenshots/yuzu-mobile-light.png" alt="Liste de courses Yuzu en mode clair" width="230"> | <img src="screenshots/yuzu-mobile.png" alt="Liste de courses Yuzu en mode sombre" width="230"> | <img src="screenshots/yuzu-mobile-history.png" alt="Ajout d’un produit avec les suggestions de l’historique" width="230"> |
 
 ## Installation
 
@@ -29,4 +37,4 @@ Sous Windows, utilisez `gradlew.bat` à la place de `./gradlew`. L’APK de test
 
 ## Licence
 
-Le client Android est publié sous [licence MIT](LICENSE). Consultez les [mentions des composants tiers](THIRD_PARTY_NOTICES.md).
+Le code du client Android sur la branche principale est publié sous [GNU GPL v3](LICENSE). Le tag `v1.0.8` a été publié sous MIT. Les bibliothèques et outils inclus sont documentés dans les [mentions des composants tiers](THIRD_PARTY_NOTICES.md).
